@@ -1,0 +1,6 @@
+{
+  "name": "Vocalis - AI Voice & Intercom Studio",
+  "description": "Create deep, cinematic, authoritative, and character-driven voiceovers and facility PA announcements with studio acoustics and custom timbres.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
